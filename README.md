@@ -1,2 +1,2 @@
 # clox
-A C++ implementation of Robert Nystorm's (@munificentbob) Creafting Interpreters book. 
+C implementation of Robert Nystorm's (@munificentbob) Creafting Interpreters book. 
